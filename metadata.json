@@ -1,0 +1,6 @@
+{
+  "name": "PulseScope",
+  "description": "TikTok OSINT intelligence platform for analyzing viral trends, audio patterns, and generating timecoded video scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
